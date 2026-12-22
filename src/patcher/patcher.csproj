@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <!-- without the number of the commit inside: the same source has to give the same file from any of them -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <!-- dotnet publish -r win-x64: a single .exe that needs no .NET installed -->
+  <PropertyGroup Condition="'$(RuntimeIdentifier)' != ''">
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <PublishTrimmed>true</PublishTrimmed>
+    <TrimMode>partial</TrimMode>
+    <JsonSerializerIsReflectionEnabledByDefault>true</JsonSerializerIsReflectionEnabledByDefault>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <!-- the trimmer can't follow the JSON dictionary nor the game's assembly: what they need is kept by name, above and below -->
+    <SuppressTrimAnalysisWarnings>true</SuppressTrimAnalysisWarnings>
+    <NoWarn>$(NoWarn);IL2026;IL2075;IL2104</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Reference Include="Mono.Cecil"><HintPath>../../third_party/mono.cecil/Mono.Cecil.dll</HintPath></Reference>
+    <!-- unscramble runs a function of one of the game's assemblies, which asks for mscorlib by name -->
+    <TrimmerRootAssembly Include="mscorlib" />
+  </ItemGroup>
+</Project>

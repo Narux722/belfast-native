@@ -1,0 +1,2162 @@
+{
+ "main.lua: OnApplicationExit": {
+  "fingerprint": "26e2e504338d883c",
+  "in": [
+   "04-escape.lua",
+   "10-phone.lua"
+  ]
+ },
+ "mgr/crimgr.lua: CheckFModeEvent": {
+  "fingerprint": "53666fbc918b37f1",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "mgr/crimgr.lua: PlayBGM": {
+  "fingerprint": "ee7f2983501e86ce",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "mgr/layerweightmgr.lua: Add2Overlay": {
+  "fingerprint": "41d99c73c04b4255",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "mgr/layerweightmgr.lua: ClearRefreshHandler": {
+  "fingerprint": "d0cf52f6bce46369",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "mgr/layerweightmgr.lua: DelFromOverlay": {
+  "fingerprint": "bdec6eb318e6be4b",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "mgr/layerweightmgr.lua: Refresh": {
+  "fingerprint": "b857ef3eddf8c11d",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "mgr/msgboxmgr.lua: ShowMsgBox": {
+  "fingerprint": "2285a42ac56827d1",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mgr/msgboxmgr.lua: closeView": {
+  "fingerprint": "9743710d7b192eb8",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "mgr/msgboxmgr.lua: commonSetting": {
+  "fingerprint": "c206fd546f90051b",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "mgr/msgboxmgr.lua: emit": {
+  "fingerprint": "8a8a1a9be6708326",
+  "in": [
+   "04-escape.lua",
+   "10-phone.lua"
+  ]
+ },
+ "mgr/msgboxmgr.lua: getMsgBoxOb": {
+  "fingerprint": "8a565091df90df15",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "mgr/msgboxmgr.lua: hide": {
+  "fingerprint": "3846ce8063971cea",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "mgr/newstylemsgboxmgr.lua: Hide": {
+  "fingerprint": "288fd8e59d637c4e",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "mgr/newstylemsgboxmgr.lua: closeView": {
+  "fingerprint": "9743710d7b192eb8",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "mgr/newstylemsgboxmgr.lua: emit": {
+  "fingerprint": "8a8a1a9be6708326",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "mgr/repairresmgr.lua: Repair": {
+  "fingerprint": "0d5e9e4fec388c0f",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "mgr/sharemgr.lua: ShowSharePanel": {
+  "fingerprint": "63a942e44c3a9cef",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "mgr/story/model/steps/dialoguestep.lua: Ctor": {
+  "fingerprint": "67fc4ffaff9b59de",
+  "in": [
+   "08-rooms.lua"
+  ]
+ },
+ "mgr/story/model/steps/storystep.lua: Ctor": {
+  "fingerprint": "8d29d6a9a1cd9466",
+  "in": [
+   "08-rooms.lua"
+  ]
+ },
+ "mgr/story/newstorymgr.lua: IsRunning": {
+  "fingerprint": "e88a89d1e986ad9d",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mgr/tipsmgr.lua: Ctor": {
+  "fingerprint": "d71b8884963e13cf",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "mgr/tipsmgr.lua: ShowTips": {
+  "fingerprint": "96a378a4ee97d41e",
+  "in": [
+   "01-settings.lua",
+   "10-phone.lua"
+  ]
+ },
+ "mgr/tracker/trackermgr.lua: Ctor": {
+  "fingerprint": "8d19876c7c3986d3",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "mgr/tracker/trackermgr.lua: Tracking": {
+  "fingerprint": "f7faa72b77557aa0",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "mgr/uimgr.lua: UpdateStick": {
+  "fingerprint": "54b4c8296ab4ac40",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/battle/battlestate.lua: GetState": {
+  "fingerprint": "320b5f62fa0a5d4a",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "mod/battle/battlestate.lua: IsPause": {
+  "fingerprint": "bc15b811dce7fcde",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "mod/battle/battlestate.lua: Update": {
+  "fingerprint": "8cd7b290f5be453c",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/aircraft/battleaircraftunit.lua: Clear": {
+  "fingerprint": "c91432b5f73f8039",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/aircraft/battleaircraftunit.lua: GetPosition": {
+  "fingerprint": "a1ba2ba0487e7e62",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/aircraft/battleaircraftunit.lua: Update": {
+  "fingerprint": "95922363b6c9dee0",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/aircraft/battleairfighterunit.lua: GetPosition": {
+  "fingerprint": "a189c65f6bd91f34",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/aircraft/battleairfighterunit.lua: Update": {
+  "fingerprint": "bf8c49dae7f300ad",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/aircraft/battleairfighterunit.lua: changeToFlyState": {
+  "fingerprint": "bd74873fd36d8e5f",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "mod/battle/data/bullet/battlebulletunit.lua: GetPosition": {
+  "fingerprint": "e9650b1a5899b385",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/bullet/battlebulletunit.lua: Update": {
+  "fingerprint": "09312e3ed82cdfd4",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/sceneobj/battleaoedata.lua: GetPosition": {
+  "fingerprint": "1ff4683a61cc8f2d",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/unit/battleunit.lua: Clear": {
+  "fingerprint": "e27a1bfed37ea610",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/unit/battleunit.lua: GetPosition": {
+  "fingerprint": "265f9c1446f78746",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/unit/battleunit.lua: Update": {
+  "fingerprint": "c2e836322c6e9796",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/vo/battlefleetmotionvo.lua: GetPos": {
+  "fingerprint": "54a84b6f6da9dc7a",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/vo/battleunitaimbiascomponent.lua: GetPosition": {
+  "fingerprint": "a1ba2ba0487e7e62",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/data/vo/battleunitaimbiascomponent.lua: Update": {
+  "fingerprint": "629c56a400de9529",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/view/camera/battlecamerautil.lua: Clear": {
+  "fingerprint": "213480d676293408",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/view/camera/battlecamerautil.lua: Deactive": {
+  "fingerprint": "f2bbafda83894c7e",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/view/camera/battlecamerautil.lua: GetCameraPoint": {
+  "fingerprint": "4f63f2f6b485a81b",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/view/camera/battlecamerautil.lua: GetS2WPoint": {
+  "fingerprint": "cc23cc8bc7fd305b",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/view/camera/battlecamerautil.lua: Update": {
+  "fingerprint": "f48224dfaba2e799",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/view/character/battlecharacter.lua: GetBonePos": {
+  "fingerprint": "f54857f94b1297e7",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/view/character/battlecharacter.lua: GetPosition": {
+  "fingerprint": "63ab5f83c510acc2",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/view/character/battlecharacter.lua: Update": {
+  "fingerprint": "492d480e707e1212",
+  "in": [
+   "06-motion.lua"
+  ]
+ },
+ "mod/battle/view/ui/formationpanel/battleskillview.lua: Ctor": {
+  "fingerprint": "e90064f11a18931d",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/battle/view/ui/formationpanel/battleskillview.lua: Dispose": {
+  "fingerprint": "00bcec6e5e96060d",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/battle/view/ui/formationpanel/battleskillview.lua: Update": {
+  "fingerprint": "67e95e751ab5c9d2",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/experiment/basedispatcher.lua: Ctor": {
+  "fingerprint": "02953f2313b1eb76",
+  "in": [
+   "12-window.lua"
+  ]
+ },
+ "mod/experiment/baseentity.lua: Ctor": {
+  "fingerprint": "41221de882dd60d0",
+  "in": [
+   "12-window.lua"
+  ]
+ },
+ "mod/experiment/world/view/wsdragproxy.lua: UpdateDrag": {
+  "fingerprint": "28b3744659a272fc",
+  "in": [
+   "12-window.lua"
+  ]
+ },
+ "mod/island/agora/model/agoraplaceableitem.lua: Ctor": {
+  "fingerprint": "6d21c8786e0083e8",
+  "in": [
+   "08-rooms.lua"
+  ]
+ },
+ "mod/island/agora/model/agoraplaceableitem.lua: IsGift": {
+  "fingerprint": "1b790719d6c0c6e5",
+  "in": [
+   "08-rooms.lua"
+  ]
+ },
+ "mod/island/core/view/islandasynloadsubview.lua: Ctor": {
+  "fingerprint": "82bbeec75f9421c9",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/island/core/view/islandbaseopview.lua: Ctor": {
+  "fingerprint": "66f40ca2805a401b",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/island/core/view/islandbaseunit.lua: Ctor": {
+  "fingerprint": "f12a89c6dc560dc9",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/island/core/view/islandbaseunit.lua: Dispose": {
+  "fingerprint": "d668da5359cc050d",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/island/core/view/islandbaseunit.lua: GetView": {
+  "fingerprint": "b4c9c04d682d0385",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/island/core/view/islandbaseunit.lua: Update": {
+  "fingerprint": "8d554f821f392c5d",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/island/core/view/islandfishingopview.lua: IsRunning": {
+  "fingerprint": "12d188c83bb2d1c9",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/island/core/view/islandopview.lua: Update": {
+  "fingerprint": "3e52914b9dfe12be",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "mod/island/islanddispatcher.lua: AddListener": {
+  "fingerprint": "252dec6a3269bac8",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/islanddispatcher.lua: Ctor": {
+  "fingerprint": "02953f2313b1eb76",
+  "in": [
+   "08-rooms.lua"
+  ]
+ },
+ "mod/island/view/base/islandbasepage.lua: AddListener": {
+  "fingerprint": "4069c90c9613ebd9",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/base/islandbasepage.lua: Ctor": {
+  "fingerprint": "3349732e317de84a",
+  "in": [
+   "08-rooms.lua",
+   "10-phone.lua"
+  ]
+ },
+ "mod/island/view/base/islandbasepage.lua: Hide": {
+  "fingerprint": "95b97226096b5211",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/base/islandbasepage.lua: Show": {
+  "fingerprint": "7d960e64f1e6504d",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/base/islandbasepage.lua: ShowMsgBox": {
+  "fingerprint": "08656a3399184c39",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/base/islandbasepage.lua: emit": {
+  "fingerprint": "d1dac41cc72a8134",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "mod/island/view/page/setting/islandsettingspage.lua: OnDestroy": {
+  "fingerprint": "aaac9d662b4aa3ef",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/islandsettingspage.lua: OnLoaded": {
+  "fingerprint": "77c9d97b886d633d",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsgraphicspanle.lua: GetTitle": {
+  "fingerprint": "b2bfcea7dabd33b0",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsgraphicspanle.lua: GetTitleEn": {
+  "fingerprint": "ff3b375c70cfebed",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsgraphicspanle.lua: GetUIName": {
+  "fingerprint": "3b0fb2d2c83541e5",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsgraphicspanle.lua: OnInit": {
+  "fingerprint": "4836e4d81eb1aea8",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsgraphicspanle.lua: OnUpdate": {
+  "fingerprint": "694a6280de6e85d5",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsothergraphicspanle.lua: GetTitle": {
+  "fingerprint": "3f06e30f4f49c4fc",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsothergraphicspanle.lua: GetTitleEn": {
+  "fingerprint": "ff3b375c70cfebed",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsothergraphicspanle.lua: GetUIName": {
+  "fingerprint": "dfcabac835cda885",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsothergraphicspanle.lua: OnInit": {
+  "fingerprint": "bc6619e4d0e47a37",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsothergraphicspanle.lua: OnUpdate": {
+  "fingerprint": "9ed83fe3290d89a3",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/setting/panels/islandsettingsothergraphicspanle.lua: SetPlayerPrefSetting": {
+  "fingerprint": "ea91903f6165428b",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "mod/island/view/page/shop/islandshopitemlayer.lua: RemoveTimer": {
+  "fingerprint": "56ae42b79cf3b0e0",
+  "in": [
+   "08-rooms.lua"
+  ]
+ },
+ "mod/island/view/page/shop/islandshopitemlayer.lua: StartTimer": {
+  "fingerprint": "9db8b46b275e6859",
+  "in": [
+   "08-rooms.lua"
+  ]
+ },
+ "mod/island/view/page/takephoto/islandphotomainpage.lua: OnInit": {
+  "fingerprint": "e4307186ff9ffb13",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "mod/island/view/page/temp/islandmailscene.lua: onBackPressed": {
+  "fingerprint": "032214bcd31fed87",
+  "in": [
+   "08-rooms.lua"
+  ]
+ },
+ "mod/island/view/util/islandtargettracker.lua: CalcNearPosition": {
+  "fingerprint": "9027e59619c14b39",
+  "in": [
+   "12-window.lua"
+  ]
+ },
+ "mod/island/view/util/islandtargettracker.lua: CalcPosition": {
+  "fingerprint": "d7fd74d9104b53fa",
+  "in": [
+   "12-window.lua"
+  ]
+ },
+ "mod/island/view/util/islandtargettracker.lua: Ctor": {
+  "fingerprint": "92734699938e82f0",
+  "in": [
+   "12-window.lua"
+  ]
+ },
+ "model/const/settingsconst.lua: GetConfigSettingsEnable": {
+  "fingerprint": "5b8c3956a5133a8e",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "model/proxy/contextproxy.lua: getCurrentContext": {
+  "fingerprint": "157273ee99d55f63",
+  "in": [
+   "01-settings.lua",
+   "09-keyboard.lua"
+  ]
+ },
+ "model/vo/basevo.lua: Ctor": {
+  "fingerprint": "35c184a70ace71f7",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "model/vo/basevo.lua: getConfig": {
+  "fingerprint": "268df4cccebd2734",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "model/vo/cryptolalia/cryptolalia.lua: Ctor": {
+  "fingerprint": "8267e70256f9d652",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "model/vo/cryptolalia/cryptolalia.lua: GetResSize": {
+  "fingerprint": "46f13e67194c9399",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "model/vo/drop.lua: Change": {
+  "fingerprint": "7d66e479280dd164",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "model/vo/drop.lua: Create": {
+  "fingerprint": "4f6e06c3b64acdb3",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "model/vo/drop.lua: getOwnedCount": {
+  "fingerprint": "628818c1438d2306",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "model/vo/guild/events/guildmission.lua: GetIcon": {
+  "fingerprint": "9ab01a08fc6bf2d6",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "model/vo/guild/events/guildmission.lua: IsBoss": {
+  "fingerprint": "cb44cfa2d5c99d9e",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "model/vo/islandevent.lua: CheckTrigger": {
+  "fingerprint": "411482fc910d3b55",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "support/helpers/m02.lua: GetImageSpriteFromAtlasAsync": {
+  "fingerprint": "c1f45f414bf36778",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "support/helpers/m02.lua: LoadSprite": {
+  "fingerprint": "b1340d35e9140d9d",
+  "in": [
+   "05-interface.lua",
+   "10-phone.lua"
+  ]
+ },
+ "support/helpers/m02.lua: getProxy": {
+  "fingerprint": "c45c387febf95293",
+  "in": [
+   "01-settings.lua",
+   "09-keyboard.lua"
+  ]
+ },
+ "support/helpers/m02.lua: split": {
+  "fingerprint": "22715e46c980815d",
+  "in": [
+   "01-settings.lua",
+   "02-fixes.lua"
+  ]
+ },
+ "support/helpers/m02.lua: tostring": {
+  "fingerprint": "5161c9a7fc301d13",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "support/helpers/permissionhelper.lua: Request3DDorm": {
+  "fingerprint": "f519a3b3a2c60526",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "support/helpers/permissionhelper.lua: RequestCamera": {
+  "fingerprint": "2c602dc31b6c8a5c",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "support/helpers/reflectionhelp.lua: RefGetField": {
+  "fingerprint": "853e5333ff11ea20",
+  "in": [
+   "03-battle.lua"
+  ]
+ },
+ "support/utils/gcthread.lua: LuaGC": {
+  "fingerprint": "a49a9aacce021a1f",
+  "in": [
+   "07-fast.lua"
+  ]
+ },
+ "support/utils/viewutils.lua: SetLayer": {
+  "fingerprint": "a61d66f4a6a4ec62",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/activity/activitymainscene.lua: onBackPressed": {
+  "fingerprint": "4342a2d3d3ba7da9",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/activity/aprilfoolbulinsubview.lua: OnInit": {
+  "fingerprint": "e9f2f5edab27b40b",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/activity/bossrush/alvit/bossrushalvitscene.lua: onBackPressed": {
+  "fingerprint": "8e849c877d3fb886",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/activity/bossrush/bossrushfleetselectview.lua: onBackPressed": {
+  "fingerprint": "9ae8587c33f1f9b6",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/activity/bossrush/remaster/bossrushalvitrescene.lua: onBackPressed": {
+  "fingerprint": "b9abaff22741ae1a",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/activity/bosssingle/bosssinglescenetemplate.lua: hideFleetEdit": {
+  "fingerprint": "7a42b5c25250a9d8",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/activity/corepage/corescenariotemplatepage.lua: SetCoreStoryPage": {
+  "fingerprint": "31998cf5de237b60",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/activity/cultivatingplant/cultivatingplantscene.lua: onBackPressed": {
+  "fingerprint": "438c47fe1af57d30",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/activity/fushunadventure/fushunadventuregame.lua: AddDebugInput": {
+  "fingerprint": "cbc0a71a94949e53",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/activity/fushunadventure/fushunadventuregame.lua: Ctor": {
+  "fingerprint": "812feeb1903f60e2",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/activity/fushunadventure/fushunadventuregame.lua: Dispose": {
+  "fingerprint": "6303cc026502d067",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/activity/islandqteminigamelayer.lua: didEnter": {
+  "fingerprint": "465d1404bdbb9aee",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/activity/senrankaguramedalscene.lua: didEnter": {
+  "fingerprint": "7da4924c03b72d0a",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/activity/senrankaguramedalscene.lua: init": {
+  "fingerprint": "aa02414c526d491d",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/activity/sixthanniversaryislanditemwindowlayer.lua: didEnter": {
+  "fingerprint": "ef4e9d0d800bc277",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/activity/sixthanniversaryislanditemwindowlayer.lua: init": {
+  "fingerprint": "08b40036ec4a427f",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/activity/towerclimbinggame/game/towerclimbingview.lua: AddDebugInput": {
+  "fingerprint": "eedd34b85fa0c8c3",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/activity/towerclimbinggame/game/towerclimbingview.lua: Ctor": {
+  "fingerprint": "0160e5f0141bfd2f",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/activity/towerclimbinggame/game/towerclimbingview.lua: Dispose": {
+  "fingerprint": "6881efaaddba39a6",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/activity/towerclimbinggame/game/towerclimbingview.lua: Update": {
+  "fingerprint": "45c778604c5d0787",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/activity/valentineqtegame/valentineqtegamepage.lua: Destroy": {
+  "fingerprint": "b860a056a28b5606",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "view/activity/worldboss/activitybossscenetemplate.lua: hideFleetEdit": {
+  "fingerprint": "d6133c473f6cd91e",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/activity/worldboss/activitybossscenetemplate.lua: onBackPressed": {
+  "fingerprint": "c8ea939b54fc844e",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/backyard/courtyardscene.lua: onBackPressed": {
+  "fingerprint": "0f07cd3ec42da785",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/base/baseeventlogic.lua: Ctor": {
+  "fingerprint": "4dd1c4b1cfc60d6c",
+  "in": [
+   "08-rooms.lua",
+   "09-keyboard.lua",
+   "10-phone.lua"
+  ]
+ },
+ "view/base/baseeventlogic.lua: emit": {
+  "fingerprint": "a5e0db0638bf9afe",
+  "in": [
+   "04-escape.lua",
+   "10-phone.lua"
+  ]
+ },
+ "view/base/baseformation.lua: Ctor": {
+  "fingerprint": "d94e60c410495975",
+  "in": [
+   "12-window.lua"
+  ]
+ },
+ "view/base/basepanel.lua: Ctor": {
+  "fingerprint": "bc5c1a094677c332",
+  "in": [
+   "12-window.lua"
+  ]
+ },
+ "view/base/basesubview.lua: Ctor": {
+  "fingerprint": "be52b72c47830a81",
+  "in": [
+   "08-rooms.lua",
+   "10-phone.lua"
+  ]
+ },
+ "view/base/basesubview.lua: Hide": {
+  "fingerprint": "3c480e29be5d90b7",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/base/basesubview.lua: OnDestroy": {
+  "fingerprint": "934aa09873b4cde5",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/base/basesubview.lua: OnInit": {
+  "fingerprint": "41c32a00d259960d",
+  "in": [
+   "01-settings.lua",
+   "05-interface.lua",
+   "10-phone.lua"
+  ]
+ },
+ "view/base/basesubview.lua: OnLoaded": {
+  "fingerprint": "63a61ebddddaee1b",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/base/basesubview.lua: PlayBGM": {
+  "fingerprint": "16f7178d7c33264b",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/base/basesubview.lua: Show": {
+  "fingerprint": "cef3690c177bf111",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/base/baseui.lua: Add2Overlay": {
+  "fingerprint": "1f18538e6bd63334",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "view/base/baseui.lua: Ctor": {
+  "fingerprint": "b548a8b60893443b",
+  "in": [
+   "08-rooms.lua",
+   "09-keyboard.lua",
+   "10-phone.lua"
+  ]
+ },
+ "view/base/baseui.lua: DelFromOverlay": {
+  "fingerprint": "389ca2c45afdeef7",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "view/base/baseui.lua: PlayBGM": {
+  "fingerprint": "16f7178d7c33264b",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/base/baseui.lua: closeView": {
+  "fingerprint": "690ddc2ce96781b6",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/base/baseui.lua: didEnter": {
+  "fingerprint": "f473c52e05e0321d",
+  "in": [
+   "02-fixes.lua",
+   "09-keyboard.lua"
+  ]
+ },
+ "view/base/baseui.lua: enter": {
+  "fingerprint": "07d97bea2597f3f2",
+  "in": [
+   "01-settings.lua",
+   "02-fixes.lua"
+  ]
+ },
+ "view/base/baseui.lua: exit": {
+  "fingerprint": "3376e21568f001b1",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/base/baseui.lua: init": {
+  "fingerprint": "ae4780053aeea9f8",
+  "in": [
+   "01-settings.lua",
+   "02-fixes.lua",
+   "10-phone.lua"
+  ]
+ },
+ "view/base/baseui.lua: onBackPressed": {
+  "fingerprint": "75c1818733f5a65f",
+  "in": [
+   "04-escape.lua",
+   "08-rooms.lua"
+  ]
+ },
+ "view/base/baseui.lua: setLayerMgrRegister": {
+  "fingerprint": "cc032051d028a017",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "view/base/baseui.lua: willExit": {
+  "fingerprint": "0530919c6db519cd",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/base/contextmediator.lua: Ctor": {
+  "fingerprint": "ac4a7e420104e1a6",
+  "in": [
+   "09-keyboard.lua",
+   "10-phone.lua"
+  ]
+ },
+ "view/base/contextmediator.lua: onBackPressed": {
+  "fingerprint": "67e3714c44ec07ac",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/battle/battlescene.lua: InitLocalSpeedBtn": {
+  "fingerprint": "5cf8c6088d6937a7",
+  "in": [
+   "03-battle.lua"
+  ]
+ },
+ "view/common/customindexlayer.lua: Clone2Full": {
+  "fingerprint": "d34cdceaae149812",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/common/customindexlayer.lua: init": {
+  "fingerprint": "535dda46d228d52e",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/common/customindexlayer.lua: willExit": {
+  "fingerprint": "589ca99485e0d295",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/dorm3d/dorm3dphotolayer.lua: init": {
+  "fingerprint": "503487cabdeca2a3",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/dorm3d/dorm3dsettingscene.lua: onBackPressed": {
+  "fingerprint": "7a97c170efa474c5",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/dorm3d/game/dorm3dvolleyballscene.lua: onBackPressed": {
+  "fingerprint": "797a2025c04a6664",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/dorm3d/instangram/dorm3dinsmainlayer.lua: FlushDownload": {
+  "fingerprint": "1c707134f8beaae8",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/dorm3d/instangram/dorm3dinsmainlayer.lua: init": {
+  "fingerprint": "88269857a209ddea",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/equipment/equipmentdesignlayer.lua: onBackPressed": {
+  "fingerprint": "b4af348d7e5e98fd",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/equipment/storehousescene.lua: onBackPressed": {
+  "fingerprint": "d3e16b48c0f64b16",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/guild/event/guildeventlayer.lua: onBackPressed": {
+  "fingerprint": "da4dbfd0e45d9e34",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/guild/event/page/guildeventpage.lua: OnInit": {
+  "fingerprint": "38245b0d08dba3aa",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/guild/event/page/guildeventpage.lua: ShowDesc": {
+  "fingerprint": "471156909c02f4dd",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/guild/guildmemberlayer.lua: onBackPressed": {
+  "fingerprint": "019eae1da2a66686",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/guild/subpages/main/guildthemepage.lua: OnInit": {
+  "fingerprint": "497a9040c8ca9526",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/guild/subpages/main/guildthemepage.lua: UpdateAllChat": {
+  "fingerprint": "1ff1f6b4c80f1ad3",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/level/levelgrid.lua: initDrag": {
+  "fingerprint": "153cf02eb25db749",
+  "in": [
+   "12-window.lua"
+  ]
+ },
+ "view/main/chatroomlayer.lua: openChatPanel": {
+  "fingerprint": "4c07b814c6769985",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/main/mail/mailscene.lua: onBackPressed": {
+  "fingerprint": "a1b2c1291950db2d",
+  "in": [
+   "08-rooms.lua"
+  ]
+ },
+ "view/main/newshop/latestskinshoplayer.lua: onBackPressed": {
+  "fingerprint": "39ef04353c2a69c0",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/main/newshop/newskinatlaslayer.lua: onBackPressed": {
+  "fingerprint": "9a8581d62942fe5e",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/main/notificationlayer.lua: updateAll": {
+  "fingerprint": "d63a23c1a4436d1b",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/mediacollection/cryptolalia/view/cryptolaliamainview.lua: Ctor": {
+  "fingerprint": "032947ae1b6ce9a8",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/mediacollection/cryptolalia/view/cryptolaliamainview.lua: FlushState": {
+  "fingerprint": "2c1ff27668cf3cfc",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/minigame/baseminigameview.lua: GetMGData": {
+  "fingerprint": "4a80ad6642fed5a6",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/boatadgameview.lua: Update": {
+  "fingerprint": "1224af216cc87b43",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/boatadgameview.lua: didEnter": {
+  "fingerprint": "9897772a7fc3e5de",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/boatadgameview.lua: gameStep": {
+  "fingerprint": "d82db7e9e4f937ad",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/boatadgameview.lua: initEvent": {
+  "fingerprint": "fe76a6e137c95823",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/castlegameview.lua: Update": {
+  "fingerprint": "c4b24f8557f8566b",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/castlegameview.lua: didEnter": {
+  "fingerprint": "874e664539a16ca7",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/castlegameview.lua: gameStep": {
+  "fingerprint": "428948cf64171e88",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/castlegameview.lua: initEvent": {
+  "fingerprint": "951948f83c9a7e3a",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/crossroadgame/ui/crossroadgamingui.lua: AddDebugInput": {
+  "fingerprint": "fb25135f77dff9e3",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/crossroadgame/ui/crossroadgamingui.lua: Ctor": {
+  "fingerprint": "c41777d2170120bd",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/cutfruitgameview.lua: Ctor": {
+  "fingerprint": "d935117ab215c0cc",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/cutfruitgameview.lua: didEnter": {
+  "fingerprint": "fe65c9ea6da68897",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/cutfruitgameview.lua: gameStep": {
+  "fingerprint": "95ee750c4f7dcc72",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/cutfruitgameview.lua: initEvent": {
+  "fingerprint": "3b234ca5426959a8",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/doappminigame/doappminigamecontroller.lua: AddDebugInput": {
+  "fingerprint": "60e418db8cdba3a2",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/doappminigame/doappminigamecontroller.lua: Ctor": {
+  "fingerprint": "c404ed09e3040dc1",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/doappminigame/doappminigamecontroller.lua: InitTimer": {
+  "fingerprint": "55f6f0029905065a",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomboatadview.lua: Update": {
+  "fingerprint": "1224af216cc87b43",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomboatadview.lua: didEnter": {
+  "fingerprint": "9897772a7fc3e5de",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomboatadview.lua: gameStep": {
+  "fingerprint": "d82db7e9e4f937ad",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomboatadview.lua: initEvent": {
+  "fingerprint": "25ca23e9974adfb9",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomfushun2view.lua: onBackPressed": {
+  "fingerprint": "52fd499a375c589e",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomhalloweenview.lua: AddDebugInput": {
+  "fingerprint": "64f16c4575039588",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomhalloweenview.lua: Update": {
+  "fingerprint": "a67fd5208cf191db",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomlaunchview.lua: Update": {
+  "fingerprint": "f18d0279fc393063",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomlaunchview.lua: didEnter": {
+  "fingerprint": "b2b4d7c2d0ea2d09",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomlaunchview.lua: gameStep": {
+  "fingerprint": "957d09c1ae136a42",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomlaunchview.lua: initEvent": {
+  "fingerprint": "11fba1e2b6098f4a",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroommusicview.lua: didEnter": {
+  "fingerprint": "5c87bbcf3a9b6498",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroommusicview.lua: gameStepNew": {
+  "fingerprint": "a3b641659275f62a",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroompipeview.lua: onBackPressed": {
+  "fingerprint": "9eed2fb29db7b596",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroompokeview.lua: onBackPressed": {
+  "fingerprint": "032214bcd31fed87",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomsnowballview.lua: AddDebugInput": {
+  "fingerprint": "a7016f648b1f7ea2",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomsnowballview.lua: Update": {
+  "fingerprint": "a67fd5208cf191db",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomsnowballview.lua: didEnter": {
+  "fingerprint": "fdcdc5612bf304f4",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomsnowballview.lua: gameStep": {
+  "fingerprint": "aec092cfb15e831c",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomwatermelonview.lua: Ctor": {
+  "fingerprint": "8ce4daa6756b6b10",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomwatermelonview.lua: didEnter": {
+  "fingerprint": "1225714bad625f4c",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomwatermelonview.lua: gameStep": {
+  "fingerprint": "e1d8b2e0e9d1543a",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/gameroomwatermelonview.lua: initEvent": {
+  "fingerprint": "edbc0ce122647362",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/halloweengameview.lua: AddDebugInput": {
+  "fingerprint": "64f16c4575039588",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/halloweengameview.lua: Update": {
+  "fingerprint": "a67fd5208cf191db",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/launchballgameview.lua: Update": {
+  "fingerprint": "f18d0279fc393063",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/launchballgameview.lua: didEnter": {
+  "fingerprint": "b2b4d7c2d0ea2d09",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/launchballgameview.lua: gameStep": {
+  "fingerprint": "957d09c1ae136a42",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/launchballgameview.lua: initEvent": {
+  "fingerprint": "24d796ca913b44f4",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/minitool/minigamejoystick.lua: BindKeys": {
+  "fingerprint": "2eb127f4305e016b",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/minitool/minigamejoystick.lua: Ctor": {
+  "fingerprint": "ba740cd6fa7d41bd",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/musicbeatgameview.lua: Ctor": {
+  "fingerprint": "e450ba224333390d",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/musicbeatgameview.lua: didEnter": {
+  "fingerprint": "9af1a9bc01a08012",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/musicbeatgameview.lua: gameStep": {
+  "fingerprint": "3ccf24a10a4036e6",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/musicbeatgameview.lua: initEvent": {
+  "fingerprint": "c8850c080b93baa8",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/musicbeatgameview.lua: onBackPressed": {
+  "fingerprint": "9eed2fb29db7b596",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/minigame/gameview/musicgameview.lua: didEnter": {
+  "fingerprint": "28eea8f89d2125b2",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/musicgameview.lua: gameStepNew": {
+  "fingerprint": "a3b641659275f62a",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/nenjuuminigame/nenjuugamecontroller.lua: AddDebugInput": {
+  "fingerprint": "44256db8d1326246",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/nenjuuminigame/nenjuugamecontroller.lua: Ctor": {
+  "fingerprint": "c404ed09e3040dc1",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/nenjuuminigame/nenjuugamecontroller.lua: InitTimer": {
+  "fingerprint": "d2d7aef241636601",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/nenjuuminigame/nenjuugamecontroller.lua: Update": {
+  "fingerprint": "a67fd5208cf191db",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/pacgameview.lua: Ctor": {
+  "fingerprint": "acf011a2e68205e9",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/pacgameview.lua: didEnter": {
+  "fingerprint": "fe65c9ea6da68897",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/pacgameview.lua: gameStep": {
+  "fingerprint": "b3bfbc541c91ca67",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/pacgameview.lua: initEvent": {
+  "fingerprint": "ed874f692ce14349",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/pipegameview.lua: onBackPressed": {
+  "fingerprint": "9eed2fb29db7b596",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/minigame/gameview/racingminigame/racingminigamecontroller.lua: Ctor": {
+  "fingerprint": "c404ed09e3040dc1",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/racingminigame/racingminigamecontroller.lua: InitTimer": {
+  "fingerprint": "6b93f6981182861f",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/sailboatgameview.lua: Update": {
+  "fingerprint": "1224af216cc87b43",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/sailboatgameview.lua: didEnter": {
+  "fingerprint": "6b101a1a0bea4084",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/sailboatgameview.lua: gameStep": {
+  "fingerprint": "d82db7e9e4f937ad",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/sailboatgameview.lua: initEvent": {
+  "fingerprint": "841db2cce437bd39",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/snowballgameview.lua: AddDebugInput": {
+  "fingerprint": "a7016f648b1f7ea2",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/snowballgameview.lua: Update": {
+  "fingerprint": "a67fd5208cf191db",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/snowballgameview.lua: didEnter": {
+  "fingerprint": "fdcdc5612bf304f4",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/snowballgameview.lua: gameStep": {
+  "fingerprint": "aec092cfb15e831c",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/tolovegameview.lua: Update": {
+  "fingerprint": "9c0f2b812ddcb5fe",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/tolovegameview.lua: didEnter": {
+  "fingerprint": "bfb6c0279927b26d",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/tolovegameview.lua: initEvent": {
+  "fingerprint": "fd7248da48ebe60a",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/tolovegameview.lua: onBackPressed": {
+  "fingerprint": "09e5a6ce2557afa6",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/minigame/gameview/touchcakegameview.lua: UpdateBeat": {
+  "fingerprint": "3a2df8e07feafcac",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/touchcakegameview.lua: didEnter": {
+  "fingerprint": "6b101a1a0bea4084",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/touchcakegameview.lua: gameStep": {
+  "fingerprint": "d94421f213fd683f",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/touchcakegameview.lua: initEvent": {
+  "fingerprint": "935b2244511b92bb",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/volleyballgameview.lua: onBackPressed": {
+  "fingerprint": "b7c904ea502d4bce",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/minigame/gameview/watermelongameview.lua: Ctor": {
+  "fingerprint": "64bb1d1968f77212",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/watermelongameview.lua: didEnter": {
+  "fingerprint": "fe65c9ea6da68897",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/watermelongameview.lua: gameStep": {
+  "fingerprint": "e1d8b2e0e9d1543a",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/watermelongameview.lua: initEvent": {
+  "fingerprint": "3f1a8e6bd2b129ac",
+  "in": [
+   "09-keyboard.lua"
+  ]
+ },
+ "view/minigame/gameview/watermelongameview.lua: onBackPressed": {
+  "fingerprint": "9eed2fb29db7b596",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/navalacademy/newtactics/newnavaltacticslayer.lua: onBackPressed": {
+  "fingerprint": "d108c1c8197368ea",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/newmain/base/mainbaseview.lua: Ctor": {
+  "fingerprint": "d6abda9cf46a6c73",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/newmain/btn/mainbasebtn.lua: Ctor": {
+  "fingerprint": "6f5a2651d9f27d1e",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/newmain/btn/maincamerabtn.lua: OpenCamera": {
+  "fingerprint": "2b9fd02307ed6a37",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/newmain/newmainscene.lua: onBackPressed": {
+  "fingerprint": "faeea296b0aeaa3f",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/newmain/page/bannerscrollrect.lua: AddDrag": {
+  "fingerprint": "26179f8616307271",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/newmain/view/mainbgview.lua: Ctor": {
+  "fingerprint": "e4c674e82b8146d5",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/newmain/view/mainbgview.lua: GetBgAndBgm": {
+  "fingerprint": "71304c0fb70ceddf",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/randomdockyard/randomdockyardscene.lua: onBackPressed": {
+  "fingerprint": "9a8581d62942fe5e",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/setting/btns/settingsdownloadablebtn.lua: Ctor": {
+  "fingerprint": "60dfd643e3f2dd0e",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/setting/newsettingsscene.lua: init": {
+  "fingerprint": "960b3ac17c43c9aa",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/newsettingsscene.lua: onBackPressed": {
+  "fingerprint": "c32efcc2c8285c51",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/setting/newsettingsscene.lua: willExit": {
+  "fingerprint": "118f8ce043593d3e",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settings3dpage.lua: GetPanels": {
+  "fingerprint": "149da0765db45d09",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settings3dpage.lua: Hide": {
+  "fingerprint": "4d25121ad97e1322",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settings3dpage.lua: OnDestroy": {
+  "fingerprint": "cff6fb774e0c1836",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settings3dpage.lua: OnLoaded": {
+  "fingerprint": "326d8455350b39b5",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settings3dpage.lua: RebuildLayout": {
+  "fingerprint": "ecaaed20a44a3f2f",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settings3dpage.lua: Show": {
+  "fingerprint": "6f52df400d556719",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settingsoptionpage.lua: GetPanels": {
+  "fingerprint": "f1e7b3c7696bcdb3",
+  "in": [
+   "01-settings.lua",
+   "10-phone.lua"
+  ]
+ },
+ "view/setting/pages/settingsoptionpage.lua: Hide": {
+  "fingerprint": "4d25121ad97e1322",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settingsoptionpage.lua: OnDestroy": {
+  "fingerprint": "cff6fb774e0c1836",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settingsoptionpage.lua: OnLoaded": {
+  "fingerprint": "5dde004e2f262bd2",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settingsoptionpage.lua: RebuildLayout": {
+  "fingerprint": "ecaaed20a44a3f2f",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settingsoptionpage.lua: Show": {
+  "fingerprint": "6f52df400d556719",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/pages/settingsotherpage.lua: GetPanels": {
+  "fingerprint": "4198a9f6d323f027",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/setting/pages/settingsrespage.lua: GetPanels": {
+  "fingerprint": "32f6f336ed16dc7d",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/graphicsettingconst.lua: SettingQuality": {
+  "fingerprint": "25b1dae55d730192",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsaccountuspanle.lua: OnInit": {
+  "fingerprint": "855b9ac4b32ab557",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/setting/panels/settingsbasepanel.lua: Ctor": {
+  "fingerprint": "3b98a12e0f4273bf",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/setting/panels/settingsbasepanel.lua: GetTitle": {
+  "fingerprint": "ee0f9c570a9922f4",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsbasepanel.lua: GetTitleEn": {
+  "fingerprint": "a91d27a94aa83b47",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsbasepanel.lua: GetUIName": {
+  "fingerprint": "2f367a4994baa7c3",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsbasepanel.lua: OnInit": {
+  "fingerprint": "41c32a00d259960d",
+  "in": [
+   "01-settings.lua",
+   "10-phone.lua"
+  ]
+ },
+ "view/setting/panels/settingsbasepanel.lua: OnUpdate": {
+  "fingerprint": "db91e28f6abd4f7c",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsfpspanle.lua: GetTitle": {
+  "fingerprint": "ae529cfda221589f",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsfpspanle.lua: GetTitleEn": {
+  "fingerprint": "5bf72f3e03fc6109",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsfpspanle.lua: GetUIName": {
+  "fingerprint": "9e5c6f73bd00370c",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsfpspanle.lua: OnInit": {
+  "fingerprint": "2c30ca5e5344f00e",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsfpspanle.lua: OnUpdate": {
+  "fingerprint": "1c4e4fadfd82c94b",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsgraphicspanle.lua: GetTitle": {
+  "fingerprint": "b2bfcea7dabd33b0",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsgraphicspanle.lua: GetTitleEn": {
+  "fingerprint": "ff3b375c70cfebed",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsgraphicspanle.lua: GetUIName": {
+  "fingerprint": "f32001a02c7ac7c8",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsgraphicspanle.lua: OnInit": {
+  "fingerprint": "41b1f7d55cd0fc5c",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsgraphicspanle.lua: OnUpdate": {
+  "fingerprint": "d1ebc769189db788",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsnotificationpanel.lua: OnInit": {
+  "fingerprint": "a88957b00ba25e31",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/setting/panels/settingsothergraphicspanle.lua: GetTitle": {
+  "fingerprint": "3f06e30f4f49c4fc",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsothergraphicspanle.lua: GetTitleEn": {
+  "fingerprint": "ff3b375c70cfebed",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsothergraphicspanle.lua: GetUIName": {
+  "fingerprint": "65dcc1fe36c32571",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsothergraphicspanle.lua: OnInit": {
+  "fingerprint": "bc6619e4d0e47a37",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsothergraphicspanle.lua: OnUpdate": {
+  "fingerprint": "9724ccd4a67323a4",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/setting/panels/settingsothergraphicspanle.lua: SetPlayerPrefSetting": {
+  "fingerprint": "506dc78a7875105c",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/ship/buildship/buildshipremindlayer.lua: onBackPressed": {
+  "fingerprint": "032214bcd31fed87",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/ship/dockyardscene.lua: back": {
+  "fingerprint": "281552563689d60e",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/ship/dockyardscene.lua: onBackPressed": {
+  "fingerprint": "b5c0be51f0e925f2",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/ship/gameroomcoinlayer.lua: onBackPressed": {
+  "fingerprint": "032214bcd31fed87",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/snapshot/snapshotscene.lua: init": {
+  "fingerprint": "32a2226bcc35abd2",
+  "in": [
+   "10-phone.lua"
+  ]
+ },
+ "view/snapshot/snapshotselectcharlayer.lua: back": {
+  "fingerprint": "994227086a009b04",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/snapshot/snapshotselectcharlayer.lua: closeSelectSkinPanel": {
+  "fingerprint": "169848b828201d76",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/snapshot/snapshotselectcharlayer.lua: initSelectSkinPanel": {
+  "fingerprint": "0637a58a0c75312e",
+  "in": [
+   "05-interface.lua"
+  ]
+ },
+ "view/ui/loadingpanel.lua: getRetainCount": {
+  "fingerprint": "208139194ad81244",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "view/ui/loadingpanel.lua: off": {
+  "fingerprint": "c962249fe44b06ae",
+  "in": [
+   "11-stuck.lua"
+  ]
+ },
+ "view/ui/uiitemlist.lua: align": {
+  "fingerprint": "fd438531dca0e7dc",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/ui/uiitemlist.lua: make": {
+  "fingerprint": "d860c459a6e27b07",
+  "in": [
+   "01-settings.lua"
+  ]
+ },
+ "view/world/worlddailytasklayer.lua: didEnter": {
+  "fingerprint": "eaecc6521cd6f24d",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/world/worlddailytasklayer.lua: hideTaskWindow": {
+  "fingerprint": "a283b9c679dc995d",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/world/worlddailytasklayer.lua: init": {
+  "fingerprint": "386ec8adf1b7fe64",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/world/worlddailytasklayer.lua: onBackPressed": {
+  "fingerprint": "eb27df0462121e46",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/world/worlddailytasklayer.lua: showTaskWindow": {
+  "fingerprint": "6bafe986aa54ca70",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/world/worldinventorylayer.lua: onBackPressed": {
+  "fingerprint": "200cd64acaa46caf",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/world/worldportlayer.lua: didEnter": {
+  "fingerprint": "449f18590000847a",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/world/worldportlayer.lua: hideTaskWindow": {
+  "fingerprint": "a283b9c679dc995d",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/world/worldportlayer.lua: init": {
+  "fingerprint": "e7f364837af6e20f",
+  "in": [
+   "02-fixes.lua"
+  ]
+ },
+ "view/world/worldportlayer.lua: onBackPressed": {
+  "fingerprint": "eb27df0462121e46",
+  "in": [
+   "04-escape.lua"
+  ]
+ },
+ "view/world/worldportlayer.lua: showTaskWindow": {
+  "fingerprint": "34b19f0f8ba8edc5",
+  "in": [
+   "02-fixes.lua"
+  ]
+ }
+}

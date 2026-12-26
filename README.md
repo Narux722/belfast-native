@@ -117,7 +117,7 @@ On **one PC**, over a few days, nearly all of it by programs that play it and co
 - Every kind of battle, 34 mini-games to their prize, the eleven rooms of Private Quarters, the island and Operation Siren, at 60 frames a second.
 - Sessions of an hour, cuts of the server in the middle of a battle, the PC going to sleep, crashes on purpose.
 - The whole client converted, and every file opened again to check it.
-- By a person: the sound, a whole period of events, from its maps to its shops, with META bosses and Extreme Challenges, the island and Private Quarters. Not yet by a person: the dorm and a controller.
+- By a person: the sound, a whole period of events, from its maps to its shops, with META bosses and Extreme Challenges, the island, the dorm and Private Quarters. Not yet by a person: a controller.
 
 **No other PC has been tried yet**, and that is the most useful thing you can do: if it doesn't open or something looks wrong, an [issue](https://github.com/Narux722/belfast-native/issues) with your graphics card and `game\log.txt` helps everybody.
 

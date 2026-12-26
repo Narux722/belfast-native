@@ -1,0 +1,11 @@
+# What each PC downloads, builds or plays with. Nothing of the game, Unity or Live2D is ever committed.
+/downloads/
+/client/
+/server/
+/build/
+/game/
+/bin/
+/Azur Lane.exe
+__pycache__/
+obj/
+*.pyc

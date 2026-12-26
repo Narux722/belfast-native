@@ -33,6 +33,15 @@ def compile_fake(name, folder):
     return out
 
 
+def compile_card(folder, cards):
+    """A vulkan-1.dll that says how many cards there are. The launcher loads the one beside it before Windows' own."""
+    out, source = folder / f"vulkan-{cards}.dll", folder / f"vulkan-{cards}.il"
+    text = (ROOT / "checks/fakes/vulkan.il").read_text(encoding="utf-8")
+    source.write_text(text.replace("ldc.i4.1 // the cards", f"ldc.i4.{cards}"), encoding="utf-8")
+    subprocess.run([str(CSC.with_name("ilasm.exe")), "-nologo", "-quiet", "-dll", "-pe64", "-x64", f"-output={out}", str(source)], check=True, capture_output=True)
+    return out
+
+
 def listens(port):
     with socket.socket() as s:
         s.settimeout(1)
@@ -93,6 +102,7 @@ class Installation:
             "    time.sleep(60)\n", encoding="utf-8")
         (folder / "bin/python.txt").write_text(sys.executable, encoding="utf-8")
         shutil.copy(ROOT / "Azur Lane.exe", folder)
+        shutil.copy(fakes / "vulkan-1.dll", folder)
         self.processes = []
         self.options()
 
@@ -106,7 +116,10 @@ class Installation:
         p = subprocess.Popen([str(self.server / "bin/belfast.exe"), "--listen", f"127.0.0.1:{port}", "--admin", f"127.0.0.1:{admin}", "--db", ".cache/belfast.db"],
                              cwd=self.server, creationflags=subprocess.CREATE_NEW_CONSOLE, startupinfo=subprocess.STARTUPINFO(dwFlags=1, wShowWindow=0))
         self.processes.append(p)
+        end = time.monotonic() + 30
         while not listens(port) or not listens(admin):
+            if p.poll() is not None or time.monotonic() > end:
+                raise RuntimeError(f"the fake server didn't open on {port} and {admin}: a port was taken, or it ended ({p.poll()})")
             time.sleep(0.05)
         return p
 
@@ -141,6 +154,7 @@ class Launcher(unittest.TestCase):
         cls.temp = Path(tempfile.mkdtemp(prefix="launcher-")).resolve()
         for n in ("server", "game"):
             compile_fake(n, cls.temp)
+        compile_card(cls.temp, 1).rename(cls.temp / "vulkan-1.dll")
 
     @classmethod
     def tearDownClass(cls):
@@ -224,6 +238,12 @@ class Launcher(unittest.TestCase):
         self.assertRegex(self.mine.log(), r"notice: The server did not start\.\s+the save is broken")
         self.assertEqual(self.mine.games(), [])
 
+    def test_a_pc_without_vulkan(self):
+        shutil.copy(compile_card(self.temp, 0), self.mine.folder / "vulkan-1.dll")
+        self.assertEqual(self.mine.play(), 1)
+        self.assertIn("The graphics card has no Vulkan", self.mine.log())
+        self.assertEqual((self.mine.events(), self.mine.games()), ([], []))
+
     def test_its_own_on_another_port_is_not_opened_twice(self):
         p = self.mine.open_by_hand(port=18795, admin=18796)
         self.assertEqual(self.mine.play(), 1)
@@ -272,6 +292,7 @@ class Launcher(unittest.TestCase):
             with self.subTest(port=port, admin=admin):
                 self.other.pack(18799)
                 p = self.other.open_by_hand(port, admin)
+                self.addCleanup(p.kill)
                 self.assertEqual(self.mine.play(), 1)
                 self.assertIn("is taken by another program", self.mine.log())
                 self.assertIsNone(p.poll())

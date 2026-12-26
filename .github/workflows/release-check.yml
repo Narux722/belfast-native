@@ -29,6 +29,9 @@ jobs:
         with:
           persist-credentials: false
           ref: refs/tags/${{ github.event.release.tag_name || inputs.tag }}
+      # v2026.12.0 is compiled with the newest .NET 8 there is, and it was made with this one
+      - name: Only the .NET 8 of the releases
+        run: Get-ChildItem "$env:ProgramFiles\dotnet\sdk\8.0.*" | Where-Object Name -ne "8.0.425" | Remove-Item -Recurse -Force
       # the one of the tag, not of the branch this runs from
       - uses: ./.github/actions/build # zizmor: ignore[self-repository]
       - name: Download the release

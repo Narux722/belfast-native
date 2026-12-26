@@ -26,6 +26,7 @@ ENV = dict(os.environ, NUGET_PACKAGES=str(WORK / "nuget"), NUGET_HTTP_CACHE_PATH
            DOTNET_CLI_UI_LANGUAGE="en", DOTNET_SKIP_FIRST_TIME_EXPERIENCE="1", DOTNET_ADD_GLOBAL_TOOLS_TO_PATH="0", DOTNET_GENERATE_ASPNET_CERTIFICATE="0",
            MSBUILDDISABLENODEREUSE="1")  # and no process of its own stays open
 
+SDK = "8.0.425"  # the releases': another one puts another .NET inside patcher.exe
 UNITY = ("UnityEngine.dll", "UnityEngine.*Module.dll")
 LIBRARIES = ("mscorlib", "netstandard", "System", "System.Core")
 GAME = ("assembly-csharp", "azurlane.references", "yongshi.blhotupdate.runtime", "crimw.criware.runtime", "azurlane.tolua.main", "azurlane.unitythreading",
@@ -48,7 +49,7 @@ def run(*command, cwd=None):
 
 
 def find_sdk():
-    """dotnet.exe and the folder of its newest .NET 8 SDK."""
+    """dotnet.exe and the folder of its .NET 8 SDK: the releases' one, or the newest."""
     dotnet = shutil.which("dotnet") or Path(os.environ.get("ProgramFiles", r"C:\Program Files"), "dotnet/dotnet.exe")
     found = []
     if Path(dotnet).is_file():
@@ -56,7 +57,10 @@ def find_sdk():
         found = [(tuple(map(int, m[1].split("."))), Path(m[2], m[1])) for m in re.finditer(r"^(8\.0\.\d+) \[(.+)\]", listed, re.M)]
     if not found:
         raise Missing("the .NET 8 SDK was not found. It is at https://dotnet.microsoft.com/download/dotnet/8.0")
-    return Path(dotnet), max(found)[1]
+    best = max(found, key=lambda x: (x[1].name == SDK, x[0]))[1]
+    if best.name != SDK:
+        print(f"with the .NET SDK {best.name}: patcher.exe won't be the one of a release, which is made with {SDK}")
+    return Path(dotnet), best
 
 
 def references():
@@ -94,14 +98,13 @@ def managed(dotnet, sdk, out):
         put(built, out / f"{name}.dll")
 
 
-def patcher(dotnet, out):
+def patcher(dotnet, sdk, out):
     if not (ROOT / "third_party/mono.cecil/Mono.Cecil.dll").is_file():
         raise Missing(r"missing from the repository: third_party\mono.cecil\Mono.Cecil.dll")
     publish = WORK / "publish"
     shutil.rmtree(publish, ignore_errors=True)
     publish.mkdir(parents=True)
-    # with another SDK installed too, the 8.0 one: another would put another runtime inside
-    (WORK / "global.json").write_text('{"sdk": {"version": "8.0.100", "rollForward": "latestFeature"}}\n', encoding="utf-8")
+    (WORK / "global.json").write_text(f'{{"sdk": {{"version": "{sdk.name}", "rollForward": "disable"}}}}\n', encoding="utf-8")
     run(dotnet, "publish", ROOT / "src/patcher/patcher.csproj", "-c", "Release", "-r", "win-x64", "-o", publish, "-v", "q", "--nologo",
         "-p:UseSharedCompilation=false", f"-p:BaseIntermediateOutputPath={WORK.as_posix()}/obj/", f"-p:BaseOutputPath={WORK.as_posix()}/bin/", cwd=WORK)
     put(publish / "patcher.exe", out / "patcher.exe")
@@ -118,7 +121,7 @@ def main():
     dotnet, sdk = find_sdk()
     made = []
     if "patcher" in parts:
-        patcher(dotnet, out)
+        patcher(dotnet, sdk, out)
         made.append("patcher.exe")
     if "managed" in parts:
         managed(dotnet, sdk, out)

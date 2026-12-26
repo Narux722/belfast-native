@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # the only thing here that comes from outside by a version: the actions of the checks
+  - package-ecosystem: github-actions
+    directories: ["/", "/.github/actions/build"]
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]

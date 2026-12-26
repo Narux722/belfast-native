@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  contents:
+    name: Nothing of the game
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -I checks/repository.py
+
+  windows:
+    name: Build and test
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/build # zizmor: ignore[self-repository]
+      - name: The download, against a CDN of its own
+        run: python -I checks\test_client.py
+      # of the conversion, only what needs no file of the game
+      - name: The conversion
+        run: python -I checks\test_bundles.py
+      - name: The launcher, with a fake game and fake servers
+        run: python -I checks\test_launcher.py

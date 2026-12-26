@@ -1,0 +1,13 @@
+name: An idea
+description: Something a PC could give the game and it doesn't have.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: The game stays the original one. What fits here is what a phone gave it, or what a PC can give it: controls, window, graphics, sound, installing.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What, and what for
+    validations:
+      required: true

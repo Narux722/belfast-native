@@ -1,0 +1,39 @@
+name: Something fails while playing
+description: The game opens, and something looks, sounds or works wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If it also happens with the game on Android, it is the server's or the pack's: report it in [Belfast Chronicle](https://github.com/Narux722/belfast-chronicle/issues).
+
+        Please don't attach files of the game, of Unity or of Live2D, nor your save or `account.txt`.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release of this project, the one of the server, and the active rotation.
+      placeholder: v2027.01.0, server v2026.12.11, r20
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what should happen
+      description: Which screen, what you did before, and whether it happens every time. A picture helps (F12 takes one).
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: The PC
+      description: Windows, processor, graphics card and its driver's version.
+      placeholder: Windows version, processor, graphics card and its driver
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: The log
+      description: The lines around the problem in `game\log.txt`, before opening the game again; the ones of before are in `game\user\logs`. Take out anything of yours before pasting.
+      render: text

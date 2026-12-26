@@ -1,0 +1,38 @@
+name: Build
+description: Compiles everything that doesn't need the game's own files, into bin and Azur Lane.exe.
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      with:
+        python-version: "3.14"
+    - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+      with:
+        # the same SDK gives the same programs: it is the one of the releases
+        dotnet-version: 8.0.425
+    # kept between runs, not to ask ziglang.org for it each time; its sum is looked at either way
+    - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ runner.temp }}\zig.zip
+        key: zig-0.17.1-windows
+    - name: Zig
+      shell: pwsh
+      run: |
+        $zip = "$env:RUNNER_TEMP\zig.zip"
+        if (-not (Test-Path $zip)) {
+          curl.exe -fsSL --retry 3 -o $zip https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip
+          if ($LASTEXITCODE) { throw "zig couldn't be downloaded" }
+        }
+        if ((Get-FileHash $zip).Hash -ne "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e") { throw "this isn't zig's file" }
+        & "$env:SystemRoot\System32\tar.exe" -xf $zip -C $env:RUNNER_TEMP
+        if ($LASTEXITCODE) { throw "zig couldn't be unpacked" }
+    - name: The converter, the sound, the Lua and the libraries of Windows
+      shell: pwsh
+      run: python -I tools\build_native.py --zig "$env:RUNNER_TEMP\zig-x86_64-windows-0.17.1\zig.exe"
+    - name: The patcher
+      shell: pwsh
+      run: python -I tools\build_managed.py patcher
+    - name: The launcher
+      shell: pwsh
+      run: python -I tools\build_launcher.py

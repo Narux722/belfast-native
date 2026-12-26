@@ -1,0 +1,39 @@
+name: Release check
+
+# The releases are put together by hand, for three of the libraries are
+# compiled against the game's own files, which are never here. This compiles
+# the rest from the release's own commit and compares it with what was
+# published, file by file.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: The release to check, for example v2027.01.0
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    name: The release is what the code gives
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          ref: refs/tags/${{ github.event.release.tag_name || inputs.tag }}
+      # the one of the tag, not of the branch this runs from
+      - uses: ./.github/actions/build # zizmor: ignore[self-repository]
+      - name: Download the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "$env:TAG" --repo "$env:GITHUB_REPOSITORY" --dir "$env:RUNNER_TEMP\release"
+      - name: Compare
+        run: python -I checks\release_matches.py "$env:RUNNER_TEMP\release\belfast-native-$env:TAG.zip" "$env:RUNNER_TEMP\release\SHA256SUMS.txt"

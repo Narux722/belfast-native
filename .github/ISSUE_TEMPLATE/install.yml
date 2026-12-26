@@ -1,0 +1,34 @@
+name: The installation stops
+description: A step of setup fails, or Azur Lane.exe doesn't open the game.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Release
+      placeholder: v2027.01.0
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: The step
+      description: The one of INSTALL.md, or what you had just done.
+      placeholder: "step 5, setup convert"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What it says
+      description: What the window says, whole, and what `.\setup check` prints.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: pc
+    attributes:
+      label: The PC
+      description: Windows, graphics card, free space, whether the folder is on an internal or an external disk, and where the APK and the OBB came from.
+    validations:
+      required: true
